@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Taller</string>
+    <string name="matricula">Matrícula</string>
+    <string name="marca">Marca</string>
+    <string name="modelo">Modelo</string>
+    <string name="kilometros">Kilómetros</string>
+    <string name="bastidor">Número de bastidor</string>
+    <string name="insertar">Insertar coche</string>
+    <string name="eliminar">Eliminar coche</string>
+    <string name="mostrar">Mostrar coches</string>
+</resources>
